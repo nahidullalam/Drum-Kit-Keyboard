@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 body {
     text-align: center;
     background-color: #2F5755;
@@ -67,3 +68,70 @@ footer {
     box-shadow: 0 3px 4px 0 #DBEDF3;
     opacity: 0.5;
 }   
+=======
+body {
+    text-align: center;
+    background-color: #2F5755;
+}
+
+h1 {
+    font-size: 5rem;
+    color: #DBEDF3;
+    font-family: "Arvo", cursive;
+    margin-top: 10%;
+}
+
+footer {
+    color: #DBEDF3;
+    font-family: cursive;
+    margin-top: 5%;
+    background-color: #5A9690;
+}
+
+.a {
+    background-image: url("images/tom1.png");
+}
+
+.s {
+    background-image: url("images/tom2.png");
+}
+
+.d {
+    background-image: url("images/tom3.png");
+}
+
+.f {
+    background-image: url("images/tom4.png");
+}
+
+.j {
+    background-image: url("images/snare.png");
+}
+
+.k {
+    background-image: url("images/crash.png");
+}
+
+.l {
+    background-image: url("images/kick.png");
+}
+
+
+.drum {
+    outline: none;
+    width: 150px;
+    height: 150px;
+    border: 10px solid #5A9690;
+    border-radius: 15px;
+    font-size: 5rem;
+    font-family: "Arvo", cursive;
+    font-weight: 900;
+    line-height: 2;
+    color: #da0463;
+    text-shadow: 3px 0 #DBEDF3;
+    text-align: center;
+    display: inline-block;
+    margin: 10px;
+    background-color: white;
+}
+>>>>>>> 1a7c724b5b85bce9973cbdd5a0e9ecc859b7eb22
