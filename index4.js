@@ -5,7 +5,6 @@
 // }
 
 // detecting button press
-
 var numberOfDrumButtons = document.querySelectorAll(".drum").length;
 // for (var i = 0; i < document.querySelectorAll(".drum").length)
 for (var i = 0; i < numberOfDrumButtons; i++) {
@@ -16,6 +15,8 @@ for (var i = 0; i < numberOfDrumButtons; i++) {
         makeSound(buttonInnerHTML);
     });
 }
+
+// detecting keyboard press
 
 document.addEventListener("keypress", function(event){
     makeSound(event.key);
