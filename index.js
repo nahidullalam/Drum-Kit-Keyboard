@@ -58,6 +58,7 @@ function makeSound(key) {
                 default: console.log(buttonInnerHTML)
         }
 }
+// animation
 
 function buttonAnimation (currentKey) {
 
