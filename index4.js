@@ -4,6 +4,8 @@
 //     alert("I got clicked")
 // }
 
+// detecting button press
+
 var numberOfDrumButtons = document.querySelectorAll(".drum").length;
 // for (var i = 0; i < document.querySelectorAll(".drum").length)
 for (var i = 0; i < numberOfDrumButtons; i++) {
